@@ -1,0 +1,7 @@
+PORTFÓLIO CLT — CARLOS HENRIQUE CINTRA
+
+Extraia o ZIP e envie TODOS os arquivos e pastas que aparecem na raiz extraída para a raiz do repositório GitHub. Não envie apenas a pasta assets: mantenha index.html, styles.css, script.js, todos os arquivos WebP e SVG, além da pasta assets.
+
+Depois de publicar, teste as imagens em: https://alem4oo0.github.io/portifolioo/verificar-imagens.html
+
+Consulte README.md para detalhes.
